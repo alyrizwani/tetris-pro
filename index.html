@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tetris Pro</title>
+    <link rel="icon" type="image/png" href="icon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="moire moire-1"></div>
+        <div class="moire moire-2"></div>
+    </div>
+    <div class="game-wrapper">
+        <div class="ui-panel left-panel">
+            <div class="glass-box score-box">
+                <p>Score</p>
+                <h2 id="score">0</h2>
+            </div>
+            <div class="glass-box">
+                <p>Lines</p>
+                <h3 id="lines">0</h3>
+            </div>
+            <div class="glass-box">
+                <p>Level</p>
+                <h3 id="level">1</h3>
+            </div>
+            <button id="start-btn">Start Game</button>
+            <button id="help-btn" class="secondary-btn">How to Play</button>
+        </div>
+        
+        <div class="game-container">
+            <canvas id="game-board" width="300" height="600"></canvas>
+        </div>
+
+        <div class="ui-panel right-panel">
+            <div class="glass-box next-piece-box">
+                <p>Next</p>
+                <canvas id="next-piece" width="120" height="120"></canvas>
+            </div>
+            <div class="glass-box controls-guide">
+                <h3>Controls</h3>
+                <ul>
+                    <li><span>&larr; / &rarr;</span> Move</li>
+                    <li><span>&uarr;</span> Rotate</li>
+                    <li><span>&darr;</span> Drop</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="help-modal" class="modal hidden">
+        <div class="modal-content glass-box">
+            <span class="close-btn">&times;</span>
+            <h2>How to Play Tetris Pro</h2>
+            <p>Score points by clearing horizontal lines.</p>
+            <ul>
+                <li><strong>Stack Pieces:</strong> Guide the falling blocks to form complete horizontal lines without any gaps.</li>
+                <li><strong>Clear Lines:</strong> A completed line disappears and awards points. Clearing multiple lines at once gives huge bonuses (Tetris!).</li>
+                <li><strong>Level Up:</strong> Every 10 lines cleared increases your level and the falling speed.</li>
+                <li><strong>Game Over:</strong> If your stack reaches the top of the board, the game ends.</li>
+            </ul>
+        </div>
+    </div>
+    
+    <script src="sound.js"></script>
+    <script src="piece.js"></script>
+    <script src="board.js"></script>
+    <script src="game.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
