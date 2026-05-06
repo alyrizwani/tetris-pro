@@ -1,4 +1,4 @@
-# Tetris Pro 🎮
+# Tetris Pro
 
 A modern, premium remake of the classic puzzle game built entirely with HTML5 Canvas, CSS3, and Vanilla JavaScript. 
 
